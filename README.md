@@ -1,5 +1,7 @@
 # 가게열기전 데이터: 한국 프랜차이즈 업종별 통계
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25232736.svg)](https://doi.org/10.5281/zenodo.25232736)
+
 [가게열기전](https://beforeopen.co.kr)이 **공정거래위원회 가맹사업 정보공개서** 공공데이터를 업종별로 집계해 공개하는 데이터예요.
 가게열기전은 프랜차이즈 브랜드별 창업비용·평균매출·가맹점 수·폐점률을 같은 기준으로 정리하고 정보공개서 원문과 대조해 비교하는 무료 창업 정보 서비스예요.
 
@@ -40,7 +42,7 @@
 
 가게열기전의 집계는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)으로 공개해요. 출처를 함께 밝혀 주세요.
 
-> 가게열기전, 공정거래위원회 가맹사업 정보공개서(2024년 실적) 업종별 집계. https://beforeopen.co.kr
+> 가게열기전 (2026). 가게열기전 데이터: 한국 프랜차이즈 업종별 통계 (v2026.12) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25232736
 
 인용 정보는 [`CITATION.cff`](CITATION.cff)에 있어요.
 
