@@ -1,0 +1,14 @@
+{
+  "title": "가게열기전 데이터: 한국 프랜차이즈 업종별 통계 (Beforeopen franchise statistics by category)",
+  "upload_type": "dataset",
+  "description": "<p>Aggregated statistics on Korean franchise businesses from Korea Fair Trade Commission (KFTC) franchise disclosure data, published by Beforeopen (가게열기전, https://beforeopen.co.kr): 6,822 brands, 2024 results.</p><p>By sector (food service, services, retail) and by 44 categories: brands, stores, new stores, closures (contract expiry and termination), closure rate, median average annual sales per store, median startup cost paid to the franchisor. Values reflect corrections checked against the original disclosure documents.</p><p>Disclosure figures are submitted by franchisors and do not guarantee any store's sales or profit.</p>",
+  "creators": [{"name": "가게열기전 (Beforeopen)"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["franchise", "Korea", "프랜차이즈", "가맹사업 정보공개서", "closure rate", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://beforeopen.co.kr", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://beforeopen.co.kr/verify/", "relation": "isDocumentedBy", "scheme": "url"}
+  ],
+  "language": "kor"
+}
