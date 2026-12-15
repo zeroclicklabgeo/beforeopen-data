@@ -1,0 +1,5 @@
+sector,brands,stores,new_stores,closures,stores_at_start,closure_rate_pct,brands_with_sales,median_avg_sales_10k_krw,brands_with_cost,median_startup_cost_10k_krw
+외식,5248,178105,33033,27406,172554,15.9,4162,27500,5245,8050
+서비스,1260,124332,24005,11494,111858,10.3,924,14000,1256,11000
+도소매,314,70747,6655,6026,70118,8.6,257,19000,314,7325
+전체,6822,373184,63693,44926,354530,12.7,5343,25500,6815,8250
