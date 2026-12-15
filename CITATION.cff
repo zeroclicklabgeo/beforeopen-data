@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "가게열기전 데이터: 한국 프랜차이즈 업종별 통계 (Beforeopen franchise statistics by category)"
+type: dataset
+authors:
+  - name: "가게열기전 (Beforeopen)"
+    website: "https://beforeopen.co.kr"
+date-released: 2026-12-15
+version: "2026.12"
+url: "https://beforeopen.co.kr"
+repository: "https://github.com/zeroclicklabgeo/beforeopen-data"
+license: CC-BY-4.0
+abstract: >-
+  Aggregated statistics on Korean franchise businesses from Korea Fair Trade
+  Commission franchise disclosure data (6,822 brands, 2024 results): brands,
+  stores, openings, closures, closure rate, median average sales and median
+  startup cost, by sector and by 44 categories.
+keywords:
+  - franchise
+  - Korea
+  - 프랜차이즈
+  - 가맹사업 정보공개서
+  - closure rate
+  - open data
